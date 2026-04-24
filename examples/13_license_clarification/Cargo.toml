@@ -10,6 +10,6 @@ name = "allow-license"
 path = "main.rs"
 
 [dependencies]
-rustls-webpki = "=0.100.1"
+rustls-webpki = "=0.103.13"
 
 [workspace]
